@@ -4,13 +4,13 @@
 
 ### Tải phim vietsub, thuyết minh · Tải video YouTube 4K, TikTok không logo, Facebook Reel, Telegram… tất cả trong một công cụ duy nhất
 
-![Version](https://img.shields.io/badge/version-2.44-blue)
+![Version](https://img.shields.io/badge/version-2.45-blue)
 ![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-success)
 ![Python](https://img.shields.io/badge/Python-3.x-yellow)
 ![Price](https://img.shields.io/badge/gi%C3%A1-mi%E1%BB%85n%20ph%C3%AD-brightgreen)
 ![Ads](https://img.shields.io/badge/qu%E1%BA%A3ng%20c%C3%A1o-kh%C3%B4ng-orange)
 
-**🎬 Movie Downloader** là phần mềm tải phim và tải video **miễn phí** trên Windows với giao diện tiếng Việt hiện đại. Chỉ cần **dán link** — tool tự nhận diện 20 nguồn hỗ trợ, tự liệt kê server, chất lượng và danh sách tập, tải về thành file **MP4 hoàn chỉnh** (tự ghép âm thanh + hình ảnh). Hỗ trợ cả **nhóm Telegram riêng tư** qua đăng nhập tài khoản. Không quảng cáo, không giới hạn số lượt tải, không cần cài thêm bất cứ thứ gì.
+**🎬 Movie Downloader** là phần mềm tải phim và tải video **miễn phí** trên Windows với giao diện tiếng Việt hiện đại. Chỉ cần **dán link** — tool tự nhận diện 21 nguồn hỗ trợ, tự liệt kê server, chất lượng và danh sách tập, tải về thành file **MP4 hoàn chỉnh** (tự ghép âm thanh + hình ảnh). Hỗ trợ cả **nhóm Telegram riêng tư** qua đăng nhập tài khoản. Không quảng cáo, không giới hạn số lượt tải, không cần cài thêm bất cứ thứ gì.
 
 [![Xem video giới thiệu](https://img.youtube.com/vi/5WpIF-61MKQ/maxresdefault.jpg)](https://youtu.be/5WpIF-61MKQ)
 
@@ -52,6 +52,7 @@
 - 📏 **Hiện dung lượng ngay khi chọn tập** — tự cộng tổng (chính xác với nguồn MP4/Abyss, ước lượng với nguồn HLS) · sau khi tải xong báo dung lượng thực của file
 - 🧩 **Tự ghép video + âm thanh** bằng ffmpeg — xuất file **MP4** mở được bằng mọi trình phát
 - 🔢 **Phim nghìn tập vẫn nhẹ nhàng** — phân trang 30 tập/lần, chọn nhanh khoảng tập `1-24,30`
+- 🎬 **VodPhim (vodphim.com)** — nhiều server, đầy đủ 1080p/720p/480p, phim lẻ 1 tập cũng lấy được
 - 🛡️ **Proxy tích hợp sẵn** — trang phim bị nhà mạng chặn? Dán proxy vào là tải tiếp, có nút kiểm tra proxy sống/chết ngay trong tool; thông minh hơn: chỉ trang web đi qua proxy, video (CDN) luôn tải trực tiếp để nhanh nhất
 - 🔔 **Tự kiểm tra bản mới** — có phiên bản mới sẽ báo kèm **toàn bộ nội dung cập nhật** ngay trong tool
 - 🧹 **Không quảng cáo, không pop-up, không thu phí** — 100% miễn phí
@@ -82,6 +83,7 @@
 | abysscdn.com · abyss.to · short.ink · playhydrax.com · zplayer.io · abyssplayer.com | Video đơn lẻ | Tích chọn chất lượng 360p / 720p / 1080p |
 | [clbphimxua.com](https://clbphimxua.com) | Phim bộ nhiều tập | Cần tài khoản trang (lưu 1 lần trong tool) |
 | sieutamphim (.fun/.pro/…) | Phim | Nguồn Abyss · **mọi tên miền sieutamphim.\*** · không cần cài thêm |
+| [vodphim.com](https://vodphim.com) | Phim | Nhiều server (Vietsub / Thuyết Minh) · **1080p / 720p / 480p** · phim lẻ cũng tải được |
 
 > 💡 Chỉ cần **dán link vào ô Kiểm tra** — tool tự nhận diện nguồn, kể cả khi trang đổi tên miền (ví dụ cobephim đổi .icu sang .com).
 
@@ -131,7 +133,7 @@
 ### 8. kkphim.com — phim HLS m3u8 trực tiếp (3 server)
 1. Dán link dạng `https://kkphim.com/phim/ten-phim` → **Kiểm tra** → tool tự đọc đủ danh sách tập, chia đúng 3 server (Vietsub / Thuyết Minh / Lồng Tiếng)
 2. Chọn tab server → tích tập → **Tải ngay** — HLS m3u8 trực tiếp, không cần cài thêm gì
-3. **Bị nhà mạng chặn?** Một số ISP chặn kkphim.com — lúc đó tool tự thử DNS dự phòng (Cloudflare DoH), nếu vẫn lỗi thì dùng **Proxy** ở cột trái (xem FAQ bên dưới)
+3. **Bị nhà mạng chặn?** Một số ISP chặn kkphim.com — tool tự thử DNS dự phòng (Cloudflare DoH); nếu vẫn lỗi: bật app **VPN 1.1.1.1** (Cloudflare, miễn phí) hoặc dùng **Proxy** ở cột trái (xem FAQ bên dưới)
 
 ### 9. Douyin — TikTok Trung Quốc (douyin.com)
 1. **Video đơn**: dán link có `modal_id=…` hoặc `/video/…`
@@ -201,6 +203,14 @@ Trang này **bắt buộc có tài khoản** mới xem được, làm 1 lần du
 
 > Mỗi server của trang dùng backend khác nhau (Abyss, OK.ru, Blogger, m3u8…) — tool tự nhận diện và tải đúng luồng. Một số server có thể bị nguồn gỡ video/bị chặn (lúc đó tool sẽ báo rõ và bạn chọn server khác).
 
+### 20. VodPhim — vodphim.com
+1. Dán link phim (`https://vodphim.com/phim/ten-phim`) → **Kiểm tra** → đủ danh sách tập chia theo server (Vietsub / Thuyết Minh); phim lẻ 1 tập hiện "FULL"
+2. Chọn chất lượng trong menu **Chất lượng (mỗi tập)** (Cao nhất = 1080p) → tích tập → **Tải ngay**
+3. Tool tự giải mã playlist của trang (chạy bộ giải mã của chính player — lần đầu dùng nguồn vodphim tool tự tải thêm helper nhỏ ~11MB, chỉ 1 lần, các lần sau dùng lại)
+4. **Phụ đề rời**: phim nào có sub WebVTT trên trang, tool tự tải file Tiếng Việt lưu cạnh MP4 (cùng tên file — trình phát tự nhận)
+
+> ID tập của vodphim xoay liên tục — tool luôn đọc lại từ trang phim nên không lo link chết.
+
 ---
 
 ## 📥 Tải về & cài đặt
@@ -260,7 +270,7 @@ Telegram chặn việc gửi mã từ IP bị đánh giá rủi ro (VPS, VPN, IP
 Không, tool chỉ có bản **64-bit** — máy tính thời nay đều dùng 64-bit.
 
 **Vì sao kkphim.com báo lỗi "Failed to connect" trên máy nhà, nhưng chạy trên mạng khác/VPS thì được?**
-Nhà mạng của bạn (ISP) đã chặn truy cập tới trang đó. Tool có sẵn mục **Proxy (nếu bị chặn)** ở cột trái: dán proxy vào theo dạng `socks5://ip:port` hoặc `http://ip:port`, bấm **Kiểm tra proxy này** — nếu hiện "dùng được!" thì quay lại dán link phim như bình thường. Proxy miễn phí trên mạng chết rất nhanh (vài phút), hãy lấy proxy còn mới/test trước. Cách ổn định nhất: dùng VPN trên máy rồi để ô proxy trống — VPN xử lý ở tầng mạng nên tool không cần biết.
+Nhà mạng của bạn (ISP) đã chặn truy cập tới trang đó. Tool có sẵn mục **Proxy (nếu bị chặn)** ở cột trái: dán proxy vào theo dạng `socks5://ip:port` hoặc `http://ip:port`, bấm **Kiểm tra proxy này** — nếu hiện "dùng được!" thì quay lại dán link phim như bình thường. Proxy miễn phí trên mạng chết rất nhanh (vài phút), hãy lấy proxy còn mới/test trước. **Cách nhanh và ổn định nhất: cài app VPN 1.1.1.1** của Cloudflare (miễn phí, Windows/Android/iOS) — bật WARP rồi tải lại, không cần cấu hình gì trong tool. Dùng VPN khác cũng được — VPN xử lý ở tầng mạng nên tool không cần biết.
 
 **Tải playlist YouTube có chọn được chất lượng không?**
 Có. Với video lẻ: tool hiện đầy đủ danh sách chất lượng để bạn chọn. Với playlist: tool tải toàn bộ ở chất lượng tốt nhất.
