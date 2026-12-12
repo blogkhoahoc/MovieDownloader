@@ -4,13 +4,13 @@
 
 ### Tải phim vietsub, thuyết minh · Tải video YouTube 4K, TikTok không logo, Facebook Reel, Telegram… tất cả trong một công cụ duy nhất
 
-![Version](https://img.shields.io/badge/version-2.45-blue)
+![Version](https://img.shields.io/badge/version-2.46-blue)
 ![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-success)
 ![Python](https://img.shields.io/badge/Python-3.x-yellow)
 ![Price](https://img.shields.io/badge/gi%C3%A1-mi%E1%BB%85n%20ph%C3%AD-brightgreen)
 ![Ads](https://img.shields.io/badge/qu%E1%BA%A3ng%20c%C3%A1o-kh%C3%B4ng-orange)
 
-**🎬 Movie Downloader** là phần mềm tải phim và tải video **miễn phí** trên Windows với giao diện tiếng Việt hiện đại. Chỉ cần **dán link** — tool tự nhận diện 21 nguồn hỗ trợ, tự liệt kê server, chất lượng và danh sách tập, tải về thành file **MP4 hoàn chỉnh** (tự ghép âm thanh + hình ảnh). Hỗ trợ cả **nhóm Telegram riêng tư** qua đăng nhập tài khoản. Không quảng cáo, không giới hạn số lượt tải, không cần cài thêm bất cứ thứ gì.
+**🎬 Movie Downloader** là phần mềm tải phim và tải video **miễn phí** trên Windows với giao diện tiếng Việt hiện đại. Chỉ cần **dán link** — tool tự nhận diện 22 nguồn hỗ trợ, tự liệt kê server, chất lượng và danh sách tập, tải về thành file **MP4 hoàn chỉnh** (tự ghép âm thanh + hình ảnh). Hỗ trợ cả **nhóm Telegram riêng tư** qua đăng nhập tài khoản. Không quảng cáo, không giới hạn số lượt tải, không cần cài thêm bất cứ thứ gì.
 
 [![Xem video giới thiệu](https://img.youtube.com/vi/5WpIF-61MKQ/maxresdefault.jpg)](https://youtu.be/5WpIF-61MKQ)
 
@@ -53,6 +53,7 @@
 - 🧩 **Tự ghép video + âm thanh** bằng ffmpeg — xuất file **MP4** mở được bằng mọi trình phát
 - 🔢 **Phim nghìn tập vẫn nhẹ nhàng** — phân trang 30 tập/lần, chọn nhanh khoảng tập `1-24,30`
 - 🎬 **VodPhim (vodphim.com)** — nhiều server, đầy đủ 1080p/720p/480p, phim lẻ 1 tập cũng lấy được
+- 🎬 **Baprang (baprang.net, baprangtv.com…)** — nguồn mới, đủ nguồn phát (Vietsub / Lồng tiếng…), **kiểm tra từng đoạn rồi tự chọn server** (HLS đủ → LoadVid → Abyss), đổi tên miền vẫn dùng được
 - 🛡️ **Proxy tích hợp sẵn** — trang phim bị nhà mạng chặn? Dán proxy vào là tải tiếp, có nút kiểm tra proxy sống/chết ngay trong tool; thông minh hơn: chỉ trang web đi qua proxy, video (CDN) luôn tải trực tiếp để nhanh nhất
 - 🔔 **Tự kiểm tra bản mới** — có phiên bản mới sẽ báo kèm **toàn bộ nội dung cập nhật** ngay trong tool
 - 🧹 **Không quảng cáo, không pop-up, không thu phí** — 100% miễn phí
@@ -84,6 +85,7 @@
 | [clbphimxua.com](https://clbphimxua.com) | Phim bộ nhiều tập | Cần tài khoản trang (lưu 1 lần trong tool) |
 | sieutamphim (.fun/.pro/…) | Phim | Nguồn Abyss · **mọi tên miền sieutamphim.\*** · không cần cài thêm |
 | [vodphim.com](https://vodphim.com) | Phim | Nhiều server (Vietsub / Thuyết Minh) · **1080p / 720p / 480p** · phim lẻ cũng tải được |
+| baprang.net · baprangtv.com | Phim | Nhiều nguồn phát (Vietsub / Lồng tiếng…) · **kiểm tra từng đoạn rồi tự chọn server** (HLS đủ → LoadVid → Abyss) · **mọi tên miền chứa chữ "baprang"** · phim lẻ cũng tải được |
 
 > 💡 Chỉ cần **dán link vào ô Kiểm tra** — tool tự nhận diện nguồn, kể cả khi trang đổi tên miền (ví dụ cobephim đổi .icu sang .com).
 
@@ -211,15 +213,28 @@ Trang này **bắt buộc có tài khoản** mới xem được, làm 1 lần du
 
 > ID tập của vodphim xoay liên tục — tool luôn đọc lại từ trang phim nên không lo link chết.
 
+### 21. Baprang — baprang.net, baprangtv.com…
+1. Dán link phim (`https://www.baprangtv.com/phim/ten-phim`) hoặc link tập (`…/tap-3`) → **Kiểm tra** → đủ danh sách tập chia theo nguồn phát (Vietsub / Lồng tiếng / Thuyết Minh…); phim lẻ 1 tập hiện "Full"
+2. Tích tập → **Tải ngay** — tool **kiểm tra từng segment của server HLS trước khi tải** (mỗi tập 5–20 giây) rồi chọn nguồn theo thứ tự:
+   - **HLS đủ 100%** (nhanh nhất) — thiếu vài đoạn mà server anh em có thì tự vá
+   - **LoadVid** — cùng bản Vietsub, đầy đủ, dùng khi HLS của tập đó bị trang thiếu đoạn
+   - **Abyss** — khi tập không có LoadVid: lấy chất lượng cao nhất trước; sau ~40 giây đo tốc độ, nếu còn phải tải quá ~15 phút thì tự hạ sang bản nhẹ hơn; bị treo ở vài phần cuối thì tự nối lại để tải nốt
+   - chỉ khi không còn nguồn đầy đủ nào: **HLS thiếu đoạn** — báo rõ thiếu mấy đoạn, mất ~bao nhiêu giây (thiếu quá nửa số đoạn thì không xuất file)
+3. Chất lượng cao nhất trang có (1080p), Vietsub ghim sẵn trong hình
+
+> **Vì sao tải Baprang hay lỗi gần cuối?** Trang lưu video thành từng đoạn trên CDN của TikTok; nhiều đoạn đã hỏng sẵn phía trang (CDN chỉ còn trả "ảnh rỗng" thay vì video, và ngày càng nhiều) — không tải lại được. Bản 2.46 kiểm tra trước nên chọn ngay nguồn còn đầy đủ, không còn cảnh tải 90% mới báo lỗi.
+>
+> **Trang đổi tên miền?** Dán link tên miền nào cũng được, miễn tên miền có chữ `baprang` (`baprang.net`, `baprangtv.com`, `baprang-xxx.top`…), kể cả khi dán thiếu `https://`. Tập chưa phát hành (khóa 🔒) được bỏ qua tự động.
+
 ---
 
 ## 📥 Tải về & cài đặt
 
-1. Vào mục [**Releases**](../../releases) → tải file **`MovieDownloader.exe`** mới nhất (v2.44)
+1. Vào mục [**Releases**](../../releases) → tải file **`MovieDownloader.exe`** mới nhất (v2.46)
 2. Chạy file trực tiếp — **không cần cài đặt, không cần Python**
 3. Dán link phim/video và tải!
 
-> 💡 **Đang dùng v2.43?** Chạy đè file mới lên bản cũ là xong — tài khoản đã lưu (kể cả đăng nhập Telegram), ffmpeg/yt-dlp đã tải đều giữ nguyên. Tool cũng **tự báo phiên bản mới** kèm nội dung cập nhật khi bạn mở app.
+> 💡 **Đang dùng bản cũ?** Chạy đè file mới lên bản cũ là xong — tài khoản đã lưu (kể cả đăng nhập Telegram), ffmpeg/yt-dlp đã tải đều giữ nguyên. Tool cũng **tự báo phiên bản mới** kèm nội dung cập nhật khi bạn mở app.
 
 **Yêu cầu hệ thống:** Windows 10 / Windows 11 **64-bit** (không hỗ trợ Windows 32-bit)
 
