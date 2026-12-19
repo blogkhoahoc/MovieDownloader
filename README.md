@@ -51,6 +51,7 @@
 - ⏸️ **Tạm dừng & tự tiếp tục (resume)** — dừng tải rồi chạy lại, tool tiếp tục từ chỗ dở, không mất phần đã tải
 - 📏 **Hiện dung lượng ngay khi chọn tập** — tự cộng tổng (chính xác với nguồn MP4/Abyss, ước lượng với nguồn HLS) · sau khi tải xong báo dung lượng thực của file
 - 🧩 **Tự ghép video + âm thanh** bằng ffmpeg — xuất file **MP4** mở được bằng mọi trình phát
+- 🎙️ **Chọn ngôn ngữ âm thanh** — video Abyss có nhiều ngôn ngữ (Nhật / Anh / Hindi…): chọn ở menu **Âm thanh** ngay trên thanh *Máy chủ & tập phim*, tool lấy đúng track tiếng đó rồi ghép vào video
 - 🔢 **Phim nghìn tập vẫn nhẹ nhàng** — phân trang 30 tập/lần, chọn nhanh khoảng tập `1-24,30`
 - 🎬 **VodPhim (vodphim.com)** — nhiều server, đầy đủ 1080p/720p/480p, phim lẻ 1 tập cũng lấy được
 - 🎬 **Baprang (baprang.net, baprangtv.com…)** — nguồn mới, đủ nguồn phát (Vietsub / Lồng tiếng…), **kiểm tra từng đoạn rồi tự chọn server** (HLS đủ → LoadVid → Abyss), đổi tên miền vẫn dùng được
@@ -66,7 +67,7 @@
 |---|---|---|
 | [phim.nguonc.com](https://phim.nguonc.com) | Phim bộ / phim lẻ | Nhiều server (Vietsub, Thuyết minh…) · tự đủ danh sách tập |
 | [ninoyo.online](https://ninoyo.online) | Phim | Tự dò số tập qua API · không cần đăng nhập |
-| [phimbet.top](https://phimbet.top) | Phim | Nguồn Abyss · tự lấy chất lượng tốt nhất |
+| [phimbet.top](https://phimbet.top) | Phim | Nguồn Abyss · tự lấy chất lượng tốt nhất · **chọn được ngôn ngữ âm thanh** |
 | [animesub.site](https://animesub.site) | Anime | Nhiều nhóm phụ đề (tự tách server riêng cho từng nhóm) |
 | animevietsub (.li/.nl/…) | Anime | Server HDX · tải trực tiếp, không cần cầu nối |
 | anime47 (.best/…) | Anime | **HLS 1080p** · web bắt buộc đăng nhập (lưu tài khoản 1 lần trong tool) · **mọi tên miền anime47.\*** |
@@ -81,9 +82,9 @@
 | [t.me](https://t.me/telegram) | **Telegram** | Kênh/nhóm công khai: quét toàn bộ video · **nhóm RIÊNG TƯ: đăng nhập Telegram 1 lần** · hỗ trợ link topic & `web.telegram.org/k/#@tên` · MP4 gốc |
 | [kkphim.com](https://kkphim.com) | Phim | HLS m3u8 trực tiếp · **3 server** (Vietsub / Thuyết Minh / Lồng Tiếng) · không cần đăng nhập |
 | [youtube.com](https://www.youtube.com) · youtu.be | Video + **Playlist** | 240p → **2160p (4K)** · tự tải yt-dlp |
-| abysscdn.com · abyss.to · short.ink · playhydrax.com · zplayer.io · abyssplayer.com | Video đơn lẻ | Tích chọn chất lượng 360p / 720p / 1080p |
+| abysscdn.com · abyss.to · short.ink · playhydrax.com · zplayer.io · abyssplayer.com | Video đơn lẻ | Tích chọn chất lượng 480p / 720p / 1080p · **chọn ngôn ngữ âm thanh** (video nhiều tiếng) |
 | [clbphimxua.com](https://clbphimxua.com) | Phim bộ nhiều tập | Cần tài khoản trang (lưu 1 lần trong tool) |
-| sieutamphim (.fun/.pro/…) | Phim | Nguồn Abyss · **mọi tên miền sieutamphim.\*** · không cần cài thêm |
+| sieutamphim (.fun/.pro/…) | Phim | Nguồn Abyss · **mọi tên miền sieutamphim.\*** · không cần cài thêm · **chọn được ngôn ngữ âm thanh** |
 | [vodphim.com](https://vodphim.com) | Phim | Nhiều server (Vietsub / Thuyết Minh) · **1080p / 720p / 480p** · phim lẻ cũng tải được |
 | baprang.net · baprangtv.com | Phim | Nhiều nguồn phát (Vietsub / Lồng tiếng…) · **kiểm tra từng đoạn rồi tự chọn server** (HLS đủ → LoadVid → Abyss) · **mọi tên miền chứa chữ "baprang"** · phim lẻ cũng tải được |
 
@@ -186,10 +187,12 @@ Trang này **bắt buộc có tài khoản** mới xem được, làm 1 lần du
 1. Dán link phim → **Kiểm tra** → tool tự lấy chất lượng tốt nhất có sẵn
 2. Tích tập → **Tải ngay** (với phimbet có thể chọn mức chất lượng Cao nhất / Trung bình / Thấp nhất ở menu bên trái)
 
-### 17. Link video đơn lẻ (Abyss) — abysscdn.com, abyss.to, short.ink, playhydrax.com…
-1. Dán link video đang mở (kiểu `https://abysscdn.com/?v=…`, `https://short.ink/…`) → **Kiểm tra**
-2. Tool liệt kê các chất lượng (360p / 720p / 1080p) — tích chất lượng muốn tải
-3. **Tải ngay**
+### 17. Link video đơn lẻ (Abyss) — abysscdn.com, abyss.to, short.ink, playhydrax.com, abyssplayer.com…
+1. Dán link video đang mở (kiểu `https://abysscdn.com/?v=…`, `https://short.ink/…`, `https://player.abyssplayer.com/…`) → **Kiểm tra**
+2. Tool liệt kê các chất lượng (480p / 720p / 1080p). Video có nhiều ngôn ngữ thì chọn tiếng ở menu **Âm thanh** nằm trên thanh *Máy chủ & tập phim* (cạnh nút Bỏ chọn / Chọn tất cả) — để **Mặc định** tool ưu tiên Tiếng Nhật nếu video có (không có thì lấy tiếng mặc định của trang); tiếng nào video có thì được đánh dấu ✓
+3. Tích chất lượng muốn tải → **Tải ngay** — tool tải phần hình rời + đúng track tiếng đã chọn rồi ghép thành 1 file MP4 (không mã hóa lại, không mất chất lượng)
+
+> 💡 Nguồn theo tập dùng Abyss (phimbet, sieutamphim, clbphimxua, animesub, baprang…) cũng có menu **Âm thanh**: chọn một lần cho cả hàng đợi. Tập nào không có tiếng đã chọn thì tool dùng tiếng mặc định (ưu tiên Tiếng Nhật, không có thì tiếng mặc định của tập đó) và báo rõ trong nhật ký.
 
 ### 18. clbphimxua.com — phim bộ cần tài khoản
 1. Bấm **🔑 Cài đặt tài khoản trang phim** ở cột trái
