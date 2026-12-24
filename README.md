@@ -4,13 +4,13 @@
 
 ### Tải phim vietsub, thuyết minh · Tải video YouTube 4K, TikTok không logo, Facebook Reel, Telegram… tất cả trong một công cụ duy nhất
 
-![Version](https://img.shields.io/badge/version-2.46-blue)
+![Version](https://img.shields.io/badge/version-2.47-blue)
 ![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-success)
 ![Python](https://img.shields.io/badge/Python-3.x-yellow)
 ![Price](https://img.shields.io/badge/gi%C3%A1-mi%E1%BB%85n%20ph%C3%AD-brightgreen)
 ![Ads](https://img.shields.io/badge/qu%E1%BA%A3ng%20c%C3%A1o-kh%C3%B4ng-orange)
 
-**🎬 Movie Downloader** là phần mềm tải phim và tải video **miễn phí** trên Windows với giao diện tiếng Việt hiện đại. Chỉ cần **dán link** — tool tự nhận diện 22 nguồn hỗ trợ, tự liệt kê server, chất lượng và danh sách tập, tải về thành file **MP4 hoàn chỉnh** (tự ghép âm thanh + hình ảnh). Hỗ trợ cả **nhóm Telegram riêng tư** qua đăng nhập tài khoản. Không quảng cáo, không giới hạn số lượt tải, không cần cài thêm bất cứ thứ gì.
+**🎬 Movie Downloader** là phần mềm tải phim và tải video **miễn phí** trên Windows với giao diện tiếng Việt hiện đại. Chỉ cần **dán link** — tool tự nhận diện 23 nguồn hỗ trợ, tự liệt kê server, chất lượng và danh sách tập, tải về thành file **MP4 hoàn chỉnh** (tự ghép âm thanh + hình ảnh). Hỗ trợ cả **nhóm Telegram riêng tư** qua đăng nhập tài khoản. Không quảng cáo, không giới hạn số lượt tải, không cần cài thêm bất cứ thứ gì.
 
 [![Xem video giới thiệu](https://img.youtube.com/vi/5WpIF-61MKQ/maxresdefault.jpg)](https://youtu.be/5WpIF-61MKQ)
 
@@ -55,6 +55,7 @@
 - 🔢 **Phim nghìn tập vẫn nhẹ nhàng** — phân trang 30 tập/lần, chọn nhanh khoảng tập `1-24,30`
 - 🎬 **VodPhim (vodphim.com)** — nhiều server, đầy đủ 1080p/720p/480p, phim lẻ 1 tập cũng lấy được
 - 🎬 **Baprang (baprang.net, baprangtv.com…)** — nguồn mới, đủ nguồn phát (Vietsub / Lồng tiếng…), **kiểm tra từng đoạn rồi tự chọn server** (HLS đủ → LoadVid → Abyss), đổi tên miền vẫn dùng được
+- ⚡ **vn2e.my** — MP4 trực tiếp tốc độ cao (~15–30 MB/s), tự dựng đủ danh sách tập kể cả phim 200+ tập
 - 🛡️ **Proxy tích hợp sẵn** — trang phim bị nhà mạng chặn? Dán proxy vào là tải tiếp, có nút kiểm tra proxy sống/chết ngay trong tool; thông minh hơn: chỉ trang web đi qua proxy, video (CDN) luôn tải trực tiếp để nhanh nhất
 - 🔔 **Tự kiểm tra bản mới** — có phiên bản mới sẽ báo kèm **toàn bộ nội dung cập nhật** ngay trong tool
 - 🧹 **Không quảng cáo, không pop-up, không thu phí** — 100% miễn phí
@@ -87,6 +88,7 @@
 | sieutamphim (.fun/.pro/…) | Phim | Nguồn Abyss · **mọi tên miền sieutamphim.\*** · không cần cài thêm · **chọn được ngôn ngữ âm thanh** |
 | [vodphim.com](https://vodphim.com) | Phim | Nhiều server (Vietsub / Thuyết Minh) · **1080p / 720p / 480p** · phim lẻ cũng tải được |
 | baprang.net · baprangtv.com | Phim | Nhiều nguồn phát (Vietsub / Lồng tiếng…) · **kiểm tra từng đoạn rồi tự chọn server** (HLS đủ → LoadVid → Abyss) · **mọi tên miền chứa chữ "baprang"** · phim lẻ cũng tải được |
+| [vn2e.my](https://www.vn2e.my) | Phim | **MP4 trực tiếp tốc độ cao** (CDN cloudcdnvn, thực đo ~15–30 MB/s) · tự dựng đủ danh sách tập kể cả phim 200+ tập · Thuyết Minh / Vietsub · phim lẻ cũng tải được |
 
 > 💡 Chỉ cần **dán link vào ô Kiểm tra** — tool tự nhận diện nguồn, kể cả khi trang đổi tên miền (ví dụ cobephim đổi .icu sang .com).
 
@@ -229,11 +231,22 @@ Trang này **bắt buộc có tài khoản** mới xem được, làm 1 lần du
 >
 > **Trang đổi tên miền?** Dán link tên miền nào cũng được, miễn tên miền có chữ `baprang` (`baprang.net`, `baprangtv.com`, `baprang-xxx.top`…), kể cả khi dán thiếu `https://`. Tập chưa phát hành (khóa 🔒) được bỏ qua tự động.
 
+### 22. vn2e.my — phim MP4 trực tiếp tốc độ cao
+1. Dán link phim (`https://www.vn2e.my/xem/phim-ten-phim-4866`) hoặc link tập (`…/phim-ten-phim-tap-5-vietsub-4866`) → **Kiểm tra** → đủ danh sách tập, chia tab **Thuyết Minh / Vietsub**; phim lẻ 1 tập cũng tải được
+2. Tích tập → **Tải ngay** — file MP4 trực tiếp từ CDN `cloudcdnvn`, thực đo ~15–30 MB/s, xuất ngay `.mp4` không cần ghép
+3. Mỗi server chỉ có một chất lượng (tốt nhất trang có) — không có menu chọn chất lượng với nguồn này
+
+> **Phim dài tập vẫn đủ danh sách:** trang web chỉ hiển thị 10 tập đầu + 50 tập cuối (phần giữa do JavaScript dựng). Tool tự đọc cấu trúc dữ liệu của trang để dựng đủ mọi tập — phim 200+ tập (THÔN PHỆ TINH KHÔNG 255 tập, Đấu Phá Thương Khung 5… ) hiện nguyên vẹn.
+>
+> **Tự xử lý lỗi nguồn:** link phát được lấy mới ngay trước khi tải từng tập; node CDN hỏng hoặc token hết hạn giữa chừng → tool tự chuyển sang node dự phòng hoặc tự lấy lại link và tải tiếp phần còn lại (không mất phần đã tải).
+>
+> Dán link Server 2/3 của trang (`…-vn2-…`) tool tự chuyển về Server 1 chuẩn — chỉ cần dán link thường là được.
+
 ---
 
 ## 📥 Tải về & cài đặt
 
-1. Vào mục [**Releases**](../../releases) → tải file **`MovieDownloader.exe`** mới nhất (v2.46)
+1. Vào mục [**Releases**](../../releases) → tải file **`MovieDownloader.exe`** mới nhất (v2.47)
 2. Chạy file trực tiếp — **không cần cài đặt, không cần Python**
 3. Dán link phim/video và tải!
 
