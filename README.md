@@ -4,13 +4,13 @@
 
 ### Tải phim vietsub, thuyết minh · Tải video YouTube 4K, TikTok không logo, Facebook Reel, Telegram… tất cả trong một công cụ duy nhất
 
-![Version](https://img.shields.io/badge/version-2.47-blue)
+![Version](https://img.shields.io/badge/version-2.48-blue)
 ![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-success)
 ![Python](https://img.shields.io/badge/Python-3.x-yellow)
 ![Price](https://img.shields.io/badge/gi%C3%A1-mi%E1%BB%85n%20ph%C3%AD-brightgreen)
 ![Ads](https://img.shields.io/badge/qu%E1%BA%A3ng%20c%C3%A1o-kh%C3%B4ng-orange)
 
-**🎬 Movie Downloader** là phần mềm tải phim và tải video **miễn phí** trên Windows với giao diện tiếng Việt hiện đại. Chỉ cần **dán link** — tool tự nhận diện 23 nguồn hỗ trợ, tự liệt kê server, chất lượng và danh sách tập, tải về thành file **MP4 hoàn chỉnh** (tự ghép âm thanh + hình ảnh). Hỗ trợ cả **nhóm Telegram riêng tư** qua đăng nhập tài khoản. Không quảng cáo, không giới hạn số lượt tải, không cần cài thêm bất cứ thứ gì.
+**🎬 Movie Downloader** là phần mềm tải phim và tải video **miễn phí** trên Windows với giao diện tiếng Việt hiện đại. Chỉ cần **dán link** — tool tự nhận diện 25 nguồn hỗ trợ, tự liệt kê server, chất lượng và danh sách tập, tải về thành file **MP4 hoàn chỉnh** (tự ghép âm thanh + hình ảnh). Hỗ trợ cả **nhóm Telegram riêng tư** qua đăng nhập tài khoản. Không quảng cáo, không giới hạn số lượt tải, không cần cài thêm bất cứ thứ gì.
 
 [![Xem video giới thiệu](https://img.youtube.com/vi/5WpIF-61MKQ/maxresdefault.jpg)](https://youtu.be/5WpIF-61MKQ)
 
@@ -56,6 +56,9 @@
 - 🎬 **VodPhim (vodphim.com)** — nhiều server, đầy đủ 1080p/720p/480p, phim lẻ 1 tập cũng lấy được
 - 🎬 **Baprang (baprang.net, baprangtv.com…)** — nguồn mới, đủ nguồn phát (Vietsub / Lồng tiếng…), **kiểm tra từng đoạn rồi tự chọn server** (HLS đủ → LoadVid → Abyss), đổi tên miền vẫn dùng được
 - ⚡ **vn2e.my** — MP4 trực tiếp tốc độ cao (~15–30 MB/s), tự dựng đủ danh sách tập kể cả phim 200+ tập
+- 🎬 **miphim (mọi tên miền)** — phim lẻ + phim bộ, HLS trực tiếp đủ server (Vietsub / Thuyết Minh); dán link phim hoặc link tập đều được
+- 📺 **bilibili.tv** — tải cả phim bản quyền lẫn **video do người dùng đăng** (`/vi/video/<id>`)
+- 🇺🇸 **tubitv.com** — phim lẻ + phim bộ Mỹ miễn phí, **MP4 chất lượng cao nhất phim có**, kèm **phụ đề rời** Tiếng Anh / Tiếng Việt khi có; cần IP Mỹ (bật VPN server Mỹ)
 - 🛡️ **Proxy tích hợp sẵn** — trang phim bị nhà mạng chặn? Dán proxy vào là tải tiếp, có nút kiểm tra proxy sống/chết ngay trong tool; thông minh hơn: chỉ trang web đi qua proxy, video (CDN) luôn tải trực tiếp để nhanh nhất
 - 🔔 **Tự kiểm tra bản mới** — có phiên bản mới sẽ báo kèm **toàn bộ nội dung cập nhật** ngay trong tool
 - 🧹 **Không quảng cáo, không pop-up, không thu phí** — 100% miễn phí
@@ -73,7 +76,7 @@
 | animevietsub (.li/.nl/…) | Anime | Server HDX · tải trực tiếp, không cần cầu nối |
 | anime47 (.best/…) | Anime | **HLS 1080p** · web bắt buộc đăng nhập (lưu tài khoản 1 lần trong tool) · **mọi tên miền anime47.\*** |
 | cobephim (.icu/.com/…) | Phim | Nhiều server qua API · tự nhận mọi tên miền cobephim |
-| [bilibili.tv](https://www.bilibili.tv/vi) | Phim / Anime | Tối đa 480P miễn phí · **tự lọc tập VIP** · tự ghép video + audio |
+| [bilibili.tv](https://www.bilibili.tv/vi) | Phim / Anime / Video người dùng | Tối đa 480P miễn phí · **tự lọc tập VIP** · tự ghép video + audio · nhận cả link video `/vi/video/<id>` |
 | [facebook.com](https://www.facebook.com) | Reel / Watch / Video | HD 720p + SD 360p · video công khai |
 | [tiktok.com](https://www.tiktok.com) | Video TikTok | **HD không logo** + bản có logo |
 | [threads.com](https://www.threads.com) | Video Threads (Meta) | MP4 trực tiếp bản tốt nhất · bài công khai |
@@ -89,6 +92,8 @@
 | [vodphim.com](https://vodphim.com) | Phim | Nhiều server (Vietsub / Thuyết Minh) · **1080p / 720p / 480p** · phim lẻ cũng tải được |
 | baprang.net · baprangtv.com | Phim | Nhiều nguồn phát (Vietsub / Lồng tiếng…) · **kiểm tra từng đoạn rồi tự chọn server** (HLS đủ → LoadVid → Abyss) · **mọi tên miền chứa chữ "baprang"** · phim lẻ cũng tải được |
 | [vn2e.my](https://www.vn2e.my) | Phim | **MP4 trực tiếp tốc độ cao** (CDN cloudcdnvn, thực đo ~15–30 MB/s) · tự dựng đủ danh sách tập kể cả phim 200+ tập · Thuyết Minh / Vietsub · phim lẻ cũng tải được |
+| miphim (.site/…) | Phim lẻ + phim bộ | **HLS trực tiếp** · đủ server (Vietsub / Thuyết Minh) · dán link phim hoặc link tập · **mọi tên miền chứa chữ "miphim"** |
+| [tubitv.com](https://tubitv.com) | Phim lẻ + phim bộ (Mỹ) | **MP4 chất lượng cao nhất phim có** (đã thấy 720p) · tự ghép video + audio · **phụ đề rời** Tiếng Anh / Tiếng Việt khi có · dán link phim, tập hoặc series · **cần IP Mỹ (VPN)** |
 
 > 💡 Chỉ cần **dán link vào ô Kiểm tra** — tool tự nhận diện nguồn, kể cả khi trang đổi tên miền (ví dụ cobephim đổi .icu sang .com).
 
@@ -163,6 +168,7 @@
 2. **Kiểm tra** → tool quét toàn bộ tập, **tự loại các tập VIP** và liệt kê các tập tải được (ví dụ Tập 1, Tập 2, tập đặc biệt…)
 3. Chọn tab chất lượng: **480P / 360P / 240P / 144P** (720p, 1080p là nội dung VIP của bilibili)
 4. Tích tập → **Tải ngay** — tool tự tải riêng video và âm thanh rồi **ghép thành MP4** bằng ffmpeg
+5. **Video do người dùng đăng** (link dạng `https://www.bilibili.tv/vi/video/2049546801`): cũng chỉ cần dán link → **Kiểm tra** → hiện các tab chất lượng (**480P / 360P / 240P / 144P**) → tích **Tập Full** → **Tải ngay**. Nếu video có phụ đề (CC) trên web, tool tự tải kèm file `.srt` (hoặc `.ass` nếu trang chỉ có bản đó) cạnh MP4 — ưu tiên tiếng Việt, rồi tiếng Anh; video sub chép cứng thì không có file kèm
 
 ### 12. cobephim — nhiều server, nhiều chất lượng
 1. Dán link phim trên bất kỳ tên miền cobephim (.icu/.com/…) → **Kiểm tra**
@@ -238,15 +244,31 @@ Trang này **bắt buộc có tài khoản** mới xem được, làm 1 lần du
 
 > **Phim dài tập vẫn đủ danh sách:** trang web chỉ hiển thị 10 tập đầu + 50 tập cuối (phần giữa do JavaScript dựng). Tool tự đọc cấu trúc dữ liệu của trang để dựng đủ mọi tập — phim 200+ tập (THÔN PHỆ TINH KHÔNG 255 tập, Đấu Phá Thương Khung 5… ) hiện nguyên vẹn.
 >
-> **Tự xử lý lỗi nguồn:** link phát được lấy mới ngay trước khi tải từng tập; node CDN hỏng hoặc token hết hạn giữa chừng → tool tự chuyển sang node dự phòng hoặc tự lấy lại link và tải tiếp phần còn lại (không mất phần đã tải).
+> **Dò cả tập web không liệt kê:** server của trang có khi bắt đầu từ một mốc cắt (ví dụ Vietsub chỉ ghi từ tập 84) nhưng file thật còn tồn tại cả các tập trước mốc đó. Tool tự dò lùi qua API phát của trang và đưa các tập này vào danh sách (THÔN PHỆ TINH KHÔNG: Vietsub có thật 176 tập từ tập 80 — web chỉ hiện 172).
+>
+> **Tự xử lý lỗi nguồn:** link phát được lấy mới ngay trước khi tải từng tập; node CDN hỏng hoặc link sai giữa chừng → tool tự chuyển sang node dự phòng hoặc tự lấy lại link và tải tiếp phần còn lại (không mất phần đã tải). Tập nào server không còn file (CDN 404) được báo rõ ngay trong nhật ký.
 >
 > Dán link Server 2/3 của trang (`…-vn2-…`) tool tự chuyển về Server 1 chuẩn — chỉ cần dán link thường là được.
+
+### 23. miphim — phim lẻ + phim bộ, HLS trực tiếp (mọi tên miền)
+1. Dán link phim (`https://miphim.site/phim/tau-buon-nguoi`) hoặc link tập (`https://miphim.site/xem-phim/tau-buon-nguoi/tap-1`) → **Kiểm tra** → tool đọc sẵn danh sách của trang: đủ mọi tập trên **3 server** (Vietsub · Server 2 Vietsub · Server 2 Thuyết Minh)
+2. Chọn tab server → tích tập (phim lẻ hiện 1 dòng **Tập Full**) → **Tải ngay** — nguồn HLS trực tiếp, không mã hóa, thực đo ~10–30 MB/s, tự ghép thành `.mp4`
+3. Phụ đề được chép cứng vào hình (không có file phụ đề rời để tải kèm)
+
+> **Trang đổi tên miền?** Dán link tên miền nào cũng được, miễn **tên miền có chữ `miphim`** (`miphim.site`, `miphim.xxx`…) — tool tự nhận, không cố định một tên miền.
+
+### 24. tubitv.com — phim lẻ + phim bộ Mỹ miễn phí (cần IP Mỹ)
+1. **Bật VPN có server ở Mỹ** trên máy (PopVPN, 1.1.1.1 WARP+…) — Tubi chỉ phát ở một số nước, IP Việt Nam bị từ chối (tool báo *"Tubi không phục vụ quốc gia của IP này"*). Không dùng VPN được thì điền proxy Mỹ vào ô **Proxy (nếu bị chặn)**
+2. Dán link phim (`https://tubitv.com/movies/461851/the-bodyguard`), link tập (`https://tubitv.com/tv-shows/200007732/…`) hoặc link series (`https://tubitv.com/series/300000435/the-saddle-club`) → **Kiểm tra**: phim lẻ hiện 1 dòng **Tập Full**, phim bộ hiện **đủ mọi tập của mọi mùa** (`S01E01`, `S01E02`…)
+3. Chọn tab **Tubi** → tích tập → **Tải ngay** — tool luôn lấy **chất lượng cao nhất** phim có (thực đo 720p), video và âm thanh là 2 luồng rời nên tool tự ghép bằng ffmpeg (cần `ffmpeg.exe`, xem mục Tải về), phụ đề rời lưu cạnh MP4: `….en.srt` (Tiếng Anh), `….vie.srt` (Tiếng Việt — nếu phim có)
+
+> **Lưu ý:** tốc độ tải phụ thuộc VPN/ proxy (thực đo qua VPN ~9 MB/s). Phim chỉ có nguồn DRM (FairPlay/Widevine) thì tool báo rõ *"chỉ có nguồn DRM"* và không tải — tool không vòng qua DRM. Link phát Tubi có thời hạn nhưng tool lấy lại ngay trước mỗi lần tải.
 
 ---
 
 ## 📥 Tải về & cài đặt
 
-1. Vào mục [**Releases**](../../releases) → tải file **`MovieDownloader.exe`** mới nhất (v2.47)
+1. Vào mục [**Releases**](../../releases) → tải file **`MovieDownloader.exe`** mới nhất (v2.48)
 2. Chạy file trực tiếp — **không cần cài đặt, không cần Python**
 3. Dán link phim/video và tải!
 
@@ -281,6 +303,9 @@ Không. File `MovieDownloader.exe` đã chứa sẵn tất cả. ffmpeg và yt-d
 
 **Vì sao phim bilibili.tv chỉ hiện vài tập?**
 Các tập còn lại là nội dung **VIP** của bilibili.tv — tool tự lọc và chỉ hiện những tập tải được ở chế độ miễn phí. Tương tự, chất lượng cao nhất miễn phí của bilibili là 480P.
+
+**Vì sao tubitv.com báo "không phục vụ quốc gia của IP này"?**
+Tubi (Mỹ) chỉ phát ở một số nước; IP Việt Nam bị từ chối ngay từ trang web. Bật **VPN có server Mỹ** trên máy rồi bấm Kiểm tra lại, hoặc điền proxy Mỹ vào ô **Proxy (nếu bị chặn)**. Tool không tự vòng qua giới hạn này.
 
 **Vì sao không tải được video Facebook ở chế độ riêng tư?**
 Chỉ những Reel / Video **công khai** mới tải được — tool không truy cập nội dung riêng tư của người khác. Video Threads cũng vậy.
