@@ -4,13 +4,13 @@
 
 ### Tải phim vietsub, thuyết minh · Tải video YouTube 4K, TikTok không logo, Facebook Reel, Telegram… tất cả trong một công cụ duy nhất
 
-![Version](https://img.shields.io/badge/version-2.48-blue)
+![Version](https://img.shields.io/badge/version-2.49-blue)
 ![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-success)
 ![Python](https://img.shields.io/badge/Python-3.x-yellow)
 ![Price](https://img.shields.io/badge/gi%C3%A1-mi%E1%BB%85n%20ph%C3%AD-brightgreen)
 ![Ads](https://img.shields.io/badge/qu%E1%BA%A3ng%20c%C3%A1o-kh%C3%B4ng-orange)
 
-**🎬 Movie Downloader** là phần mềm tải phim và tải video **miễn phí** trên Windows với giao diện tiếng Việt hiện đại. Chỉ cần **dán link** — tool tự nhận diện 25 nguồn hỗ trợ, tự liệt kê server, chất lượng và danh sách tập, tải về thành file **MP4 hoàn chỉnh** (tự ghép âm thanh + hình ảnh). Hỗ trợ cả **nhóm Telegram riêng tư** qua đăng nhập tài khoản. Không quảng cáo, không giới hạn số lượt tải, không cần cài thêm bất cứ thứ gì.
+**🎬 Movie Downloader** là phần mềm tải phim và tải video **miễn phí** trên Windows với giao diện tiếng Việt hiện đại. Chỉ cần **dán link** — tool tự nhận diện 27 nguồn hỗ trợ, tự liệt kê server, chất lượng và danh sách tập, tải về thành file **MP4 hoàn chỉnh** (tự ghép âm thanh + hình ảnh). Hỗ trợ cả **nhóm Telegram riêng tư** qua đăng nhập tài khoản. Không quảng cáo, không giới hạn số lượt tải, không cần cài thêm bất cứ thứ gì.
 
 [![Xem video giới thiệu](https://img.youtube.com/vi/5WpIF-61MKQ/maxresdefault.jpg)](https://youtu.be/5WpIF-61MKQ)
 
@@ -59,6 +59,9 @@
 - 🎬 **miphim (mọi tên miền)** — phim lẻ + phim bộ, HLS trực tiếp đủ server (Vietsub / Thuyết Minh); dán link phim hoặc link tập đều được
 - 📺 **bilibili.tv** — tải cả phim bản quyền lẫn **video do người dùng đăng** (`/vi/video/<id>`)
 - 🇺🇸 **tubitv.com** — phim lẻ + phim bộ Mỹ miễn phí, **MP4 chất lượng cao nhất phim có**, kèm **phụ đề rời** Tiếng Anh / Tiếng Việt khi có; cần IP Mỹ (bật VPN server Mỹ)
+- 🍿 **bapphim.com** — phim lẻ + phim bộ (vietsub chép cứng), HLS 1080p, **tải đúng bản "sạch" web đang phát (tự cắt đoạn quảng cáo chèn sẵn trong phim)**, đủ server kể cả server nhúng
+- 🎬 **lookmovie2.to** — phim lẻ + phim bộ Âu Mỹ, **HLS 1080p / 720p / 480p không mã hoá**, chọn chất lượng ở menu **Chất lượng**, kèm phụ đề rời (Tiếng Việt → Tiếng Anh); nhận cả link show và link 1 tập `/episode/view/…?s=2&e=6`
+- 🔧 **Sửa lỗi 2 trang đổi cấu trúc**: **phim.nguonc.com** (trình phát mới — trước đây báo *"không tải được playlist (HTTP 403)"*) và **cobephim** (player mới, phụ đề rời) — cả hai tải lại được như cũ
 - 🛡️ **Proxy tích hợp sẵn** — trang phim bị nhà mạng chặn? Dán proxy vào là tải tiếp, có nút kiểm tra proxy sống/chết ngay trong tool; thông minh hơn: chỉ trang web đi qua proxy, video (CDN) luôn tải trực tiếp để nhanh nhất
 - 🔔 **Tự kiểm tra bản mới** — có phiên bản mới sẽ báo kèm **toàn bộ nội dung cập nhật** ngay trong tool
 - 🧹 **Không quảng cáo, không pop-up, không thu phí** — 100% miễn phí
@@ -94,6 +97,8 @@
 | [vn2e.my](https://www.vn2e.my) | Phim | **MP4 trực tiếp tốc độ cao** (CDN cloudcdnvn, thực đo ~15–30 MB/s) · tự dựng đủ danh sách tập kể cả phim 200+ tập · Thuyết Minh / Vietsub · phim lẻ cũng tải được |
 | miphim (.site/…) | Phim lẻ + phim bộ | **HLS trực tiếp** · đủ server (Vietsub / Thuyết Minh) · dán link phim hoặc link tập · **mọi tên miền chứa chữ "miphim"** |
 | [tubitv.com](https://tubitv.com) | Phim lẻ + phim bộ (Mỹ) | **MP4 chất lượng cao nhất phim có** (đã thấy 720p) · tự ghép video + audio · **phụ đề rời** Tiếng Anh / Tiếng Việt khi có · dán link phim, tập hoặc series · **cần IP Mỹ (VPN)** |
+| [bapphim.com](https://bapphim.com) | Phim lẻ + phim bộ | **HLS trực tiếp 1080p** (vietsub chép cứng) · **bản sạch: tự cắt quảng cáo chèn sẵn trong stream như web** · đủ server (kể cả server nhúng) · dán link `#/phim/<tên-phim>` hoặc `#/xem/…` |
+| [lookmovie2.to](https://www.lookmovie2.to) | Phim lẻ + phim bộ (Âu Mỹ) | **HLS 1080p / 720p / 480p không mã hoá** · chọn chất lượng ở menu **Chất lượng** · **phụ đề rời** Tiếng Việt → Tiếng Anh khi có · dán link phim, show hoặc 1 tập `/episode/view/…?s=2&e=6` |
 
 > 💡 Chỉ cần **dán link vào ô Kiểm tra** — tool tự nhận diện nguồn, kể cả khi trang đổi tên miền (ví dụ cobephim đổi .icu sang .com).
 
@@ -264,11 +269,28 @@ Trang này **bắt buộc có tài khoản** mới xem được, làm 1 lần du
 
 > **Lưu ý:** tốc độ tải phụ thuộc VPN/ proxy (thực đo qua VPN ~9 MB/s). Phim chỉ có nguồn DRM (FairPlay/Widevine) thì tool báo rõ *"chỉ có nguồn DRM"* và không tải — tool không vòng qua DRM. Link phát Tubi có thời hạn nhưng tool lấy lại ngay trước mỗi lần tải.
 
+### 25. bapphim.com — phim lẻ + phim bộ (vietsub chép cứng, 1080p)
+1. Dán link phim (`https://bapphim.com/#/phim/ten-phim`) hoặc link đang xem (`https://bapphim.com/#/xem/ten-phim/tap-02`) → **Kiểm tra** → tool nạp đủ server, đủ tập của trang (phim lẻ hiện 1 dòng **Tập Full**)
+2. Chọn tab server → tích tập → **Tải ngay** — nguồn HLS trực tiếp (thực đo 1080p), tự ghép thành `.mp4`. **Tool tải đúng bản "sạch" mà web đang phát**: stream gốc của trang có một đoạn quảng cáo (~35 giây) chèn sẵn giữa phim, web cắt đoạn đó bằng API của họ — tool làm y vậy; API đó không phản hồi thì tool tự lọc quảng cáo khỏi stream gốc. Phụ đề tiếng Việt **chép cứng** trong hình (không có file phụ đề rời)
+3. Phim có nhiều server (ví dụ server nhúng dự phòng) thì mỗi server một tab; server "VIP" bị khóa, không có link thì tool bỏ qua
+
+> **Lưu ý:** trang chạy dữ liệu trên Cloudflare Workers nên thỉnh thoảng quá tải — nếu tool báo lỗi HTTP 429 / *"hết hạn mức Cloudflare"* thì chờ một lúc rồi bấm Kiểm tra lại (không phải lỗi tool).
+
+### 26. lookmovie2.to — phim lẻ + phim bộ Âu Mỹ (1080p / 720p / 480p)
+1. Dán 1 trong 3 dạng link → **Kiểm tra**:
+   - phim lẻ: `https://www.lookmovie2.to/movies/view/1072755-minutemen-2008` → 1 dòng **Tập Full**
+   - phim bộ (show): `https://www.lookmovie2.to/shows/view/11218290-sweetpea-2024` → **đủ mọi tập của mọi mùa** (`S01E01`, `S01E02`…; show chỉ 1 mùa hiện `01`, `02`…)
+   - 1 tập đang xem: `https://www.lookmovie2.to/episode/view/11218290-sweetpea-2024?s=2&e=6` → đúng tập đó (`S02E06`)
+2. Chọn chất lượng ở menu **Chất lượng (mỗi tập)** ở cột trái (ngay dưới mục *Hiệu suất*): **Cao nhất** (1080p) / **Trung bình** (720p) / **Thấp nhất** (480p) — phim không có đủ 3 mức thì tool lấy mức gần nhất phim có
+3. Tích tập → **Tải ngay** — HLS không mã hoá, tự ghép thành `.mp4` (cần `ffmpeg.exe`, xem mục Tải về); phụ đề rời lưu cạnh MP4: `….vie.vtt` (Tiếng Việt nếu phim có), `….en.vtt` (Tiếng Anh) — ưu tiên tiếng Việt trước
+
+> **Lưu ý:** link phát của trang chỉ sống vài tiếng — tool tự lấy link mới ngay trước mỗi lần tải, để tool mở bao lâu cũng không sao. Kho phim chủ yếu là phim / show Âu Mỹ, phụ đề đa số chỉ có tiếng Anh (chưa thấy tiếng Việt). Trang đổi đuôi tên miền vẫn dùng được (mọi link có chữ "lookmovie").
+
 ---
 
 ## 📥 Tải về & cài đặt
 
-1. Vào mục [**Releases**](../../releases) → tải file **`MovieDownloader.exe`** mới nhất (v2.48)
+1. Vào mục [**Releases**](../../releases) → tải file **`MovieDownloader.exe`** mới nhất (v2.49)
 2. Chạy file trực tiếp — **không cần cài đặt, không cần Python**
 3. Dán link phim/video và tải!
 
@@ -306,6 +328,12 @@ Các tập còn lại là nội dung **VIP** của bilibili.tv — tool tự l�
 
 **Vì sao tubitv.com báo "không phục vụ quốc gia của IP này"?**
 Tubi (Mỹ) chỉ phát ở một số nước; IP Việt Nam bị từ chối ngay từ trang web. Bật **VPN có server Mỹ** trên máy rồi bấm Kiểm tra lại, hoặc điền proxy Mỹ vào ô **Proxy (nếu bị chặn)**. Tool không tự vòng qua giới hạn này.
+
+**Vì sao bapphim.com báo lỗi HTTP 429 / "hết hạn mức Cloudflare"?**
+Trang bapphim chạy dữ liệu trên Cloudflare Workers; lúc quá tải, API của trang tạm nghỉ (trình duyệt cũng không mở được phim lúc đó). Chờ một lúc rồi bấm Kiểm tra lại — không phải lỗi tool. Server ghi "VIP" của trang bị khóa, không có link nên tool không hiện; các server còn lại tải bình thường.
+
+**lookmovie2.to: chọn chất lượng ở đâu, có phụ đề tiếng Việt không?**
+Chọn ở menu **Chất lượng (mỗi tập)** ở cột trái, ngay dưới mục *Hiệu suất*: Cao nhất = 1080p, Trung bình = 720p, Thấp nhất = 480p (tùy phim có mức nào). Phụ đề rời được lưu ưu tiên **Tiếng Việt trước, rồi Tiếng Anh**; hiện trang chủ yếu có phụ đề tiếng Anh (chưa thấy tiếng Việt).
 
 **Vì sao không tải được video Facebook ở chế độ riêng tư?**
 Chỉ những Reel / Video **công khai** mới tải được — tool không truy cập nội dung riêng tư của người khác. Video Threads cũng vậy.
